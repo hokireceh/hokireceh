@@ -1,54 +1,58 @@
 <div align="center">
 
-<!-- ANIMATED BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,14,20,24&height=200&section=header&text=@Hokireceh&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=55&desc=Developer%20%7C%20Automator%20%7C%20Psychology%20Nerd&descAlignY=78&descSize=16&descColor=A78BFA" />
+# @Hokireceh
 
-</div>
-
-<div align="center">
+### Developer | Automator | Psychology Nerd
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=800&color=A78BFA&center=true&vCenter=true&random=false&width=550&lines=⚡+Ngoding.+Ngopi.+Ngendok.;🤖+Automasi+adalah+seni+malas+sing+pinter;🧠+Psikologi+%2B+Code+%3D+Magic+✨;🔥+Build+fast%2C+learn+faster%2C+repeat;🚀+Ojo+mageran+rek%2C+gas+poll!)](https://git.io/typing-svg)
 
-<br/>
-
 ![Profile Views](https://komarev.com/ghpvc/?username=Hokireceh&color=A78BFA&style=for-the-badge&label=Wong+Sing+Mampir)
-&nbsp;
 ![GitHub followers](https://img.shields.io/github/followers/Hokireceh?color=F9A8D4&style=for-the-badge&logo=github&label=Followers)
-&nbsp;
 ![GitHub Stars](https://img.shields.io/github/stars/Hokireceh?color=A78BFA&style=for-the-badge&logo=github&label=Stars)
+
+> Seni, kebebasan, dan kreativitas akan lebih cepat mengubah masyarakat daripada politik.
 
 </div>
 
----
+## Halo, saya Hokireceh
 
-<img align="right" width="340" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmc1ZXRrN2oydmt1NnVtZnZ4cWZ4b2pseDI0OGZnem85MXhzZ2VucyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zzkmCf5CeIRqDNntmo/giphy.webp" />
+Saya membangun otomasi, tools kecil, eksperimen AI agent, dan game ringan dari Indonesia. Saya suka mengubah rasa penasaran menjadi sesuatu yang bisa dijalankan, diuji, lalu diperbaiki lagi.
 
-### 〔 `whoami` 〕
+Prinsip saya sederhana: **gawe cepet, rusak sek, ben iso sinau** — buat dulu, biarkan gagal, lalu belajar dari hasilnya.
 
 ```yaml
-name     : Hokireceh
-role     : Developer & Automator
-location : Indonesia 🇮🇩
-mood     : Always caffeinated ☕
+name: Hokireceh
+role: Developer & Automator
+location: Indonesia
+focus:
+  - Advanced automation
+  - AI-agent experiments
+  - Small tools with sharp edges
+  - Psychology meets UX
+mood: Always caffeinated
 ```
 
-**🧠 About Me:**
-- 🔥 Developer yang **suka eksplorasi hal baru**
-- 🤖 Obsesi sama **Otomasi & Psikologi**
-- 🕶️ Introvert di dunia nyata, extrovert di kode
-- 💡 Percaya: *"Gawe cepet, rusak sek, ben iso sinau"*
-- 🌍 Misi: Bikin internet jadi tempat yang lebih **oke**
-- 🎯 Sekarang: Deep dive ke **Advanced Automation + UX Psychology**
+## Fokus Saat Ini
 
-<br clear="right"/>
+- Mengembangkan otomasi dan bot yang praktis dipakai.
+- Bereksperimen dengan AI agent untuk membuat tools, game, dan karya generatif kecil.
+- Menggabungkan psikologi, UX, dan kode agar produk terasa lebih manusiawi.
+- Mengejar proyek kecil yang selesai, bukan sekadar ide besar yang berhenti di catatan.
 
----
+## Proyek Unggulan
 
-### 〔 Jurus Pamungkas 〕
+| Proyek | Kenapa menarik | Stack |
+| --- | --- | --- |
+| [melody-in-frame](https://github.com/hokireceh/melody-in-frame) | Mengubah delapan nada dari alamat wallet menjadi gambar partitur “Your Melody” yang siap dibingkai. | TypeScript |
+| [hidden-spec-cli-01](https://github.com/hokireceh/hidden-spec-cli-01) | `mend`, satu alat patch untuk berbagai format edit AI. | TypeScript |
+| [tiny-chess-01](https://github.com/hokireceh/tiny-chess-01) | Mesin catur alpha-beta ringkas dalam Python 4 KB. | Python |
+| [sokoban-solver-01-run-20261121](https://github.com/hokireceh/sokoban-solver-01-run-20261121) | Solver Sokoban yang mengejar solusi dengan dorongan paling optimal. | TypeScript |
+| [png-squeeze-01-run-20261127](https://github.com/hokireceh/png-squeeze-01-run-20261127) | Kompresor ulang PNG lossless untuk memperkecil screenshot tanpa mengorbankan kualitas. | TypeScript |
+| [best-cooking-game-20261125](https://github.com/hokireceh/best-cooking-game-20261125) | Dapur Kilat, game memasak 2D cepat: terima pesanan, potong, panggang, sajikan. | JavaScript |
 
-<div align="center">
+## Jurus Pamungkas
 
-**[ Languages ]**
+### Bahasa
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -57,83 +61,34 @@ mood     : Always caffeinated ☕
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**[ Tools & Ecosystem ]**
+### Tools & Ekosistem
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-</div>
-
----
-
-### 〔 Lagi Ngapain? 〕
-
-<table align="center">
-  <tr>
-    <td align="center" width="200">
-      <img src="https://img.shields.io/badge/🔭_FOKUS-Automation-A78BFA?style=for-the-badge" /><br/>
-      <sub>Advanced automation & bot development</sub>
-    </td>
-    <td align="center" width="200">
-      <img src="https://img.shields.io/badge/🌱_EXPLORE-Psikologi+UX-F9A8D4?style=for-the-badge" /><br/>
-      <sub>Psychology meets UX Design magic ✨</sub>
-    </td>
-    <td align="center" width="200">
-      <img src="https://img.shields.io/badge/🤫_BUILDING-Secret_Project-81E6D9?style=for-the-badge" /><br/>
-      <sub>Coming soon — bakal bikin kaget 😈</sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-> 🎵 **Ngoding mode:** `☕ Kopi` + `🎧 Lo-fi beats` + `🌙 Deep focus`
->
-> 💬 **Daily mantra:** *"Coding is art, debugging is detective work, shipping is glory"*
-
----
-
-### 〔 GitHub Stats 〕
+## GitHub Stats
 
 <div align="center">
 
-<!-- Row 1: Summary Cards (paling reliable, hosted di Vercel) -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hokireceh&theme=material_palenight" height="160" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hokireceh&theme=material_palenight" height="160" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hokireceh&theme=material_palenight" height="160"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hokireceh&theme=material_palenight" height="160"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Hokireceh&theme=material_palenight&utcOffset=8" height="160"/>
 
-<br/>
-
-<!-- Row 2: Productive time + Most commit language -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hokireceh&theme=material_palenight" height="160" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Hokireceh&theme=material_palenight&utcOffset=8" height="160" />
-
-<br/><br/>
-
-<!-- Row 3: Full profile summary -->
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hokireceh&theme=material_palenight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hokireceh&theme=material_palenight" width="95%"/>
 
 </div>
 
----
-
-### 〔 Hubungi Aku 〕
+## Hubungi Aku
 
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-ads.hokireceh@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ads.hokireceh@gmail.com)
-&nbsp;
 [![Telegram](https://img.shields.io/badge/Telegram-@HokiReceh-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/cs_hokirecehbot)
 
-<br/>
-
-```
-📬 DM mlebu     → tak bales
-🤝 Collab invite → gas poll
-☠️ Yang toxic    → langsung blok
-```
+[Website](https://hokireceh.online) · [TikTok](https://www.tiktok.com/@tentangblockchain) · [Telegram](https://t.me/tentangblockchain)
 
 </div>
 
@@ -141,14 +96,6 @@ mood     : Always caffeinated ☕
 
 <div align="center">
 
-### 🚀 *Terus sinau, terus berkarya, ojo mageran rek!*
-
-<br/>
-
-*"The best code is the one that solves real problems. The best developer is the one who never stops learning."*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=80&section=footer&reversal=false" />
+**Build fast. Learn faster. Repeat.**
 
 </div>
