@@ -46,8 +46,8 @@ mood: Always caffeinated
 | [melody-in-frame](https://github.com/hokireceh/melody-in-frame) | Mengubah delapan nada dari alamat wallet menjadi gambar partitur “Your Melody” yang siap dibingkai. | TypeScript |
 | [hidden-spec-cli-01](https://github.com/hokireceh/hidden-spec-cli-01) | `mend`, satu alat patch untuk berbagai format edit AI. | TypeScript |
 | [tiny-chess-01](https://github.com/hokireceh/tiny-chess-01) | Mesin catur alpha-beta ringkas dalam Python 4 KB. | Python |
-| [sokoban-solver-01-run-20261121](https://github.com/hokireceh/sokoban-solver-01-run-20261121) | Solver Sokoban yang mengejar solusi dengan dorongan paling optimal. | TypeScript |
-| [png-squeeze-01-run-20261127](https://github.com/hokireceh/png-squeeze-01-run-20261127) | Kompresor ulang PNG lossless untuk memperkecil screenshot tanpa mengorbankan kualitas. | TypeScript |
+| [sokoban-solver-01-run-20261121](https://github.com/hokireceh/sokoban-solver-01-run-20261121) | Solver Sokoban push-optimal; kelima level praktik selesai pada jumlah dorongan optimal (skor 1.000.000/1.000.000). | TypeScript |
+| [png-squeeze-01-run-20261127](https://github.com/hokireceh/png-squeeze-01-run-20261127) | Kompresor ulang PNG lossless untuk screenshot 1280×720; output byte-identical dengan skor praktik sekitar 705.000/1.000.000, di atas baseline sekitar 420.000. | TypeScript |
 | [best-cooking-game-20261125](https://github.com/hokireceh/best-cooking-game-20261125) | Dapur Kilat, game memasak 2D cepat: terima pesanan, potong, panggang, sajikan. | JavaScript |
 
 ## Jurus Pamungkas
